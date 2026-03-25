@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stratum — Data Product Consulting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <rect x="0" y="14" width="12" height="14" rx="2" fill="#6366f1"/>
+          <rect x="8" y="7" width="12" height="21" rx="2" fill="#818cf8" opacity="0.8"/>
+          <rect x="16" y="0" width="12" height="28" rx="2" fill="#c7d2fe" opacity="0.6"/>
+        </svg>
+        Stratum
+      </a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#why">Why us</a></li>
+        <li><a href="#waitlist" class="btn btn-sm">Join waitlist</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="badge">Now accepting founding clients</div>
+      <h1>Turn your data into<br /><span class="gradient-text">products that ship.</span></h1>
+      <p class="hero-sub">
+        Stratum helps companies design, build, and scale data products — from
+        strategy to production. No fluff. Just clean architecture, fast
+        delivery, and measurable outcomes.
+      </p>
+      <div class="hero-cta">
+        <a href="#waitlist" class="btn btn-primary">Join the waitlist</a>
+        <a href="#services" class="btn btn-ghost">See what we do ↓</a>
+      </div>
+      <div class="social-proof">
+        <span>Trusted by teams at</span>
+        <div class="logo-strip">
+          <span>Fintech</span>
+          <span>Healthcare</span>
+          <span>E-commerce</span>
+          <span>SaaS</span>
+          <span>Logistics</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-bar">
+    <div class="container stats-grid">
+      <div class="stat">
+        <span class="stat-num">4×</span>
+        <span class="stat-label">faster time-to-value</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">60%</span>
+        <span class="stat-label">reduction in data debt</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">production-ready delivery</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">3 wk</span>
+        <span class="stat-label">avg. sprint to first product</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Services</div>
+        <h2>Everything your data product needs, nothing it doesn't</h2>
+        <p>We embed with your team at any stage — from zero to production.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>
+          </div>
+          <h3>Data Product Strategy</h3>
+          <p>Define the right products to build. We audit your existing data landscape, identify high-value opportunities, and create a prioritized roadmap your team can execute on.</p>
+          <ul class="card-list">
+            <li>Data audit & gap analysis</li>
+            <li>Opportunity scoring framework</li>
+            <li>12-month product roadmap</li>
+          </ul>
+        </div>
+        <div class="card card-featured">
+          <div class="card-badge">Most popular</div>
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3>End-to-End Build</h3>
+          <p>We design and build your data product from scratch — pipelines, models, APIs, and dashboards — and hand it off fully documented and production-ready.</p>
+          <ul class="card-list">
+            <li>Ingestion & transformation pipelines</li>
+            <li>Data models & semantic layer</li>
+            <li>APIs, dashboards & self-serve tools</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Data Platform Architecture</h3>
+          <p>Modernise your stack without the migration horror. We design scalable, cost-effective architectures using the right tools for your stage and scale.</p>
+          <ul class="card-list">
+            <li>Stack selection & cost modelling</li>
+            <li>Migration planning</li>
+            <li>dbt, Snowflake, BigQuery, Spark</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <h3>Fractional Data Leadership</h3>
+          <p>Get a senior data product or engineering leader on your team, part-time. Perfect for startups and scale-ups that need strategic guidance without a full-time hire.</p>
+          <ul class="card-list">
+            <li>Fractional Head of Data</li>
+            <li>Technical due diligence</li>
+            <li>Team hiring & mentorship</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+          <h3>AI & ML Product Integration</h3>
+          <p>Move beyond PoCs. We help you ship ML-powered features into production — including feature stores, model serving, monitoring, and feedback loops.</p>
+          <ul class="card-list">
+            <li>Feature engineering & stores</li>
+            <li>Model deployment & monitoring</li>
+            <li>LLM integration & RAG pipelines</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Team Training & Enablement</h3>
+          <p>Upskill your existing team with hands-on workshops and pairing sessions. We leave your team more capable, not dependent on us.</p>
+          <ul class="card-list">
+            <li>Data product thinking workshops</li>
+            <li>dbt & modern stack training</li>
+            <li>Documentation & runbooks</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section-dark" id="how">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow eyebrow-light">How it works</div>
+        <h2>From first call to first product in weeks</h2>
+        <p>A clear, structured process so you always know where things stand.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h3>Discovery call</h3>
+            <p>30 minutes. We learn about your business, your data, and where you're stuck. You leave with a clear sense of what's possible.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h3>Diagnostic sprint</h3>
+            <p>One week. We dig into your codebase, systems, and team. We deliver a written diagnosis with recommended next steps and pricing.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h3>Build & ship</h3>
+            <p>Two-to-four week sprints with weekly demos. You see progress constantly, not just at the end.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <h3>Handoff & support</h3>
+            <p>Full documentation, knowledge transfer, and 30 days of post-launch support. Your team owns it completely.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section" id="why">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Why Stratum</div>
+        <h2>Built by practitioners, not slide-deck consultants</h2>
+        <p>We've shipped data products at scale. We know what works — and what wastes time.</p>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <div class="pillar-icon">⚡</div>
+          <h3>Speed over ceremony</h3>
+          <p>No 60-page strategy decks. We ship working software, iterate fast, and measure results — every sprint.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">🏗</div>
+          <h3>Opinionated architecture</h3>
+          <p>We have strong views on what good looks like. We'll tell you honestly when a technology choice will hurt you later.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">🤝</div>
+          <h3>We work inside your team</h3>
+          <p>We don't disappear and return with deliverables. We pair, review, and collaborate in your tools, your repos, your channels.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">📐</div>
+          <h3>Outcome-focused contracts</h3>
+          <p>We price around outcomes, not hours. If we don't deliver, we don't bill. Simple as that.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WAITLIST -->
+  <section class="section section-accent" id="waitlist">
+    <div class="container">
+      <div class="waitlist-box">
+        <div class="waitlist-content">
+          <div class="eyebrow eyebrow-light">Early access</div>
+          <h2>Join the waitlist</h2>
+          <p>
+            We're onboarding a small cohort of founding clients in Q2 2026.
+            Founding clients get priority access, locked-in rates, and direct
+            input into how we build Stratum.
+          </p>
+          <ul class="waitlist-perks">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Free 60-min diagnostic session (founding clients only)
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              20% off first engagement
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Guaranteed response within 24 hours
+            </li>
+          </ul>
+        </div>
+        <div class="waitlist-form-wrap">
+          <form class="waitlist-form" id="waitlistForm" novalidate>
+            <div class="form-group">
+              <label for="name">Your name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Work email</label>
+              <input type="email" id="email" name="email" placeholder="jane@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="company">Company</label>
+              <input type="text" id="company" name="company" placeholder="Acme Inc." required />
+            </div>
+            <div class="form-group">
+              <label for="challenge">Biggest data challenge (optional)</label>
+              <textarea id="challenge" name="challenge" rows="3" placeholder="e.g. We can't trust our metrics, our pipelines keep breaking..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Reserve my spot →
+            </button>
+            <p class="form-disclaimer">No spam. No sales calls unless you want one. Just a personal reply.</p>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon">✓</div>
+            <h3>You're on the list!</h3>
+            <p>We'll be in touch within 24 hours. Check your inbox for a confirmation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="logo logo-light">
+        <svg width="22" height="22" viewBox="0 0 28 28" fill="none">
+          <rect x="0" y="14" width="12" height="14" rx="2" fill="#6366f1"/>
+          <rect x="8" y="7" width="12" height="21" rx="2" fill="#818cf8" opacity="0.8"/>
+          <rect x="16" y="0" width="12" height="28" rx="2" fill="#c7d2fe" opacity="0.6"/>
+        </svg>
+        Stratum
+      </a>
+      <p class="footer-tagline">Data products, shipped.</p>
+      <p class="footer-copy">&copy; 2026 Stratum Consulting. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
